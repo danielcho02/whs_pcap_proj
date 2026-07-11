@@ -1,0 +1,33 @@
+[*] capture interface: eth0
+[*] start capturing TCP packets (Ctrl+C to stop)
+
+============================================================
+[Ethernet Header]
+  Src MAC : 00:15:5d:12:34:56
+  Dst MAC : 00:15:5d:65:43:21
+[IP Header]
+  Src IP  : 172.20.10.2
+  Dst IP  : 34.223.124.45
+[TCP Header]
+  Src Port: 53342
+  Dst Port: 80
+[Message]
+GET / HTTP/1.1
+Host: neverssl.com
+User-Agent: curl/8.5.0
+Accept: */*
+
+============================================================
+[Ethernet Header]
+  Src MAC : 00:15:5d:65:43:21
+  Dst MAC : 00:15:5d:12:34:56
+[IP Header]
+  Src IP  : 34.223.124.45
+  Dst IP  : 172.20.10.2
+[TCP Header]
+  Src Port: 80
+  Dst Port: 53342
+[Message]
+HTTP/1.1 200 OK
+Date: Tue, 01 Jul 2026 07:45:21 GMT
+Content-Type: text/html

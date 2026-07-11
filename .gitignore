@@ -1,0 +1,12 @@
+sniffer
+*.o
+*.out
+*.pcap
+*.cap
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.gif
+.DS_Store
+core
